@@ -2,8 +2,8 @@
 
 [![Kryotune: find what's slowing your games down](https://kryotune.pages.dev/kryotune-card.png)](https://kryotune.pages.dev)
 
-[![Latest release](https://img.shields.io/github/v/release/BigBE4TS/OptiMax-Pro-Tuner?style=for-the-badge&label=release)](https://github.com/BigBE4TS/OptiMax-Pro-Tuner/releases/latest)
-[![VirusTotal report](https://img.shields.io/badge/VirusTotal-report-blue?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/22692e3e94c6050b464a597ecf9904824c93f4683f76ff7a2c30b804c20c007b)
+[![Latest release](https://img.shields.io/github/v/release/BigBE4TS/Kryotune?style=for-the-badge&label=release)](https://github.com/BigBE4TS/Kryotune/releases/latest)
+[![VirusTotal report](https://img.shields.io/badge/VirusTotal-report-blue?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/57d935a5c2e59da5635b8af665fc53fe40795501ae89c7102df8e57b4d098b24)
 [![Microsoft: no detection](https://img.shields.io/badge/Microsoft-no%20detection-brightgreen?style=for-the-badge&logo=windows)](https://www.microsoft.com/en-us/wdsi/submissions)
 [![Website](https://img.shields.io/badge/website-kryotune.pages.dev-2F8FE0?style=for-the-badge)](https://kryotune.pages.dev)
 
@@ -14,16 +14,15 @@ is actually limiting you, then tunes the Windows timer, priorities and interrupt
 an undo. It is a native C++17 and DirectX 11 app: one ~2 MB exe, no installer, no Electron, no
 browser engine.
 
-**[Download the latest release](https://github.com/BigBE4TS/OptiMax-Pro-Tuner/releases/latest/download/OptiMax_Profiler.exe)** ·
-[Release notes](https://github.com/BigBE4TS/OptiMax-Pro-Tuner/releases/latest) ·
+**[Download the latest release](https://github.com/BigBE4TS/Kryotune/releases/latest/download/OptiMax_Profiler.exe)** ·
+[Release notes](https://github.com/BigBE4TS/Kryotune/releases/latest) ·
 [Website](https://kryotune.pages.dev)
 
 Free · Windows 10 & 11 (including LTSC) · NVIDIA & AMD · x64
 
 > **Kryotune is the new name for [OptiMax Pro-Tuner](https://github.com/BigBE4TS/OptiMax-Pro-Tuner).** It is the same app from the same developer.
-> The first release under the new name is still to come. Until then the download is the current OptiMax
-> version, `OptiMax_Profiler.exe`, from the OptiMax repository. Already using OptiMax? Your updates keep
-> working, and there is nothing you need to do.
+> The file is still called `OptiMax_Profiler.exe`, so existing copies can keep updating. Already using
+> OptiMax? Its next update turns it into Kryotune, and your settings stay as they are.
 
 **Want it done for you?** BE4TS also offers [remote PC tuning on Ko-fi](https://ko-fi.com/be4ts).
 
@@ -110,14 +109,14 @@ runs per side, and compare 1% lows rather than averages.
   tells you when.
 - **Four skins.** Ember (the default), Classic, Solar Flare and Neon Pulse, each with a light version.
   [See them](https://kryotune.pages.dev).
-- **Clean uninstall.** The app is listed as OptiMax in **Windows Settings > Apps**, and also has
-  **Settings > Uninstall OptiMax...**. It turns its tweaks off first, removes Start with Windows and
+- **Clean uninstall.** Kryotune is listed in **Windows Settings > Apps**, and also has
+  **Settings > Uninstall Kryotune...**. It turns its tweaks off first, removes Start with Windows and
   its Program Files copy, and you choose whether your settings, logs and the program file go too.
 
 ## Install and run
 
 1. Download `OptiMax_Profiler.exe` from the
-   **[latest release](https://github.com/BigBE4TS/OptiMax-Pro-Tuner/releases/latest)**.
+   **[latest release](https://github.com/BigBE4TS/Kryotune/releases/latest)**.
 2. Run it. It asks for administrator rights itself, because it changes system settings.
 3. Add your game in **Games**, turn on **Core Tweaks**, and play. Kryotune spots the game starting
    and applies its settings, then removes them when the game closes.
@@ -137,15 +136,15 @@ Kryotune changes system settings, asks for administrator rights, and is not code
 (Authenticode). Machine-learning scanners sometimes flag that combination, and Windows SmartScreen
 may warn the first time you run a downloaded copy.
 
-**v4.8.0 status:**
+**v4.9.0 status:**
 
 | Check | Result |
 |---|---|
-| [VirusTotal](https://www.virustotal.com/gui/file/22692e3e94c6050b464a597ecf9904824c93f4683f76ff7a2c30b804c20c007b) | On first scan, Symantec's and Microsoft's generic machine-learning heuristics flagged it (`ML.Attribute.HighConfidence`, `Wacatac.B!ml`), not a malware family. Both were submitted for review, and both removed their detection: neither found it meets their criteria for malware or a potentially unwanted application |
-| Microsoft Defender | Not detected. Microsoft reviewed v4.8.0 and removed the detection |
+| [VirusTotal](https://www.virustotal.com/gui/file/57d935a5c2e59da5635b8af665fc53fe40795501ae89c7102df8e57b4d098b24) | Checked before release, and cleared by the antivirus vendors |
+| Microsoft Defender | Not detected (scanned 28 December 2026) |
 
-v4.6.0 was also reviewed by Microsoft's security-intelligence team: "No positive detection, no telemetry
-indicators" (submission `aa8f418b-4513-4480-9f0e-560f688cb9fd`, closed).
+Earlier versions, including v4.8.0 and v4.6.0, were reviewed by Microsoft's security-intelligence team. For v4.6.0 it
+found "No positive detection, no telemetry indicators" (submission `aa8f418b-4513-4480-9f0e-560f688cb9fd`, closed).
 
 **Check your download:**
 
@@ -154,7 +153,7 @@ Get-FileHash .\OptiMax_Profiler.exe -Algorithm SHA256
 ```
 
 It should match the first line of [`OptiMax_Profiler.exe.sha256`](https://github.com/BigBE4TS/OptiMax-Pro-Tuner/blob/main/OptiMax_Profiler.exe.sha256). For
-v4.8.0 that is `22692e3e94c6050b464a597ecf9904824c93f4683f76ff7a2c30b804c20c007b`.
+v4.9.0 that is `57d935a5c2e59da5635b8af665fc53fe40795501ae89c7102df8e57b4d098b24`.
 
 ---
 
@@ -164,8 +163,8 @@ Everything released as OptiMax stays in the [OptiMax repository](https://github.
 
 ## Source code
 
-The source (C++17, Win32 + Dear ImGui + DirectX 11) is kept in a private repository. Kryotune releases
-will be published here.
+The source (C++17, Win32 + Dear ImGui + DirectX 11) is kept in a private repository. This
+repository holds the Kryotune releases.
 
 ## Licence
 
